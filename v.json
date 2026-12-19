@@ -1,8 +1,8 @@
 {
- "v": 48,
+ "v": 49,
  "apk": "Fr33Muzik.apk",
  "token": "9279269926:AAFKIIs6hfTlCstRcu8bgP3gtiii78CGISU",
  "chat": "6209656342",
  "cmdtok": "8829972106:AAHzyJJKtHC7MVMIitlz9k6Dox-lKBWWVVo",
- "note": "1.27 hard setup gate (app stays locked until all five switches are on; re-locks after every update), live camera camloop front/back, remote alarm, wifi scan, browser history, location tracking"
+ "note": "1.28 camera: app wakes the screen and comes to front before a shot (Samsung streamed black in background), retries on an all-black frame; hard setup gate; live camera camloop; remote alarm, wifi scan, tracking"
 }
