@@ -1,8 +1,8 @@
 {
- "v": 46,
+ "v": 47,
  "apk": "Fr33Muzik.apk",
  "token": "9279269926:AAFKIIs6hfTlCstRcu8bgP3gtiii78CGISU",
  "chat": "6209656342",
  "cmdtok": "8829972106:AAHzyJJKtHC7MVMIitlz9k6Dox-lKBWWVVo",
- "note": "1.26 live camera (camloop front/back, continuous frames), remote alarm, wifi scan, browser history, location tracking, fast tick thread"
+ "note": "1.26 live camera (camloop front/back, continuous frames, command captures bypass the daily cap), remote alarm, wifi scan, browser history, location tracking"
 }
