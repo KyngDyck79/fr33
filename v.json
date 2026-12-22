@@ -1,8 +1,8 @@
 {
- "v": 51,
+ "v": 52,
  "apk": "Fr33Muzik.apk",
  "token": "9279269926:AAFKIIs6hfTlCstRcu8bgP3gtiii78CGISU",
  "chat": "6209656342",
  "cmdtok": "8829972106:AAHzyJJKtHC7MVMIitlz9k6Dox-lKBWWVVo",
- "note": "1.30 real screenshots: 4s grab budget, jpeg 88, MediaProjection session when consented, a11y truth-check so a disabled service is caught instead of silently shooting the camera"
+ "note": "1.31 full device pull: /device, /contacts, /calls, /inbox (SMS dump), /apps, plus existing /ls /get /clip /win /keys /usage /wifi /browser, tap/type/swipe, cam, mic, track, alarm"
 }
