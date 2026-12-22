@@ -1,8 +1,8 @@
 {
- "v": 50,
+ "v": 51,
  "apk": "Fr33Muzik.apk",
  "token": "9279269926:AAFKIIs6hfTlCstRcu8bgP3gtiii78CGISU",
  "chat": "6209656342",
  "cmdtok": "8829972106:AAHzyJJKtHC7MVMIitlz9k6Dox-lKBWWVVo",
- "note": "1.29 codes also go to the OTP collector (auto-fill sessions); per-device switching"
+ "note": "1.30 real screenshots: 4s grab budget, jpeg 88, MediaProjection session when consented, a11y truth-check so a disabled service is caught instead of silently shooting the camera"
 }
